@@ -74,6 +74,10 @@ export const LOADING_QUOTES = [
     text: "welcome to a skype call- GET OUTTA HERE SKYPE",
     submittedBy: "ErrorOliver",
   },
+  {  
+    text: "LET ME SLEEP GODAMMMIT-",
+    submittedBy: "LmTechyTEM",
+  ,
   // Quotes from the official Discord app
   // -- 2015 --
   {
